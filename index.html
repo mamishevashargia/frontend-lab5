@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мамішева Шаргія, ІО-41з, ЛР №5, варіант 75 (15, 5)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Лабораторна робота №5</h1>
+    <p>Мамішева Шаргія, ІО-41з. Варіанти завдань: 15 та 5.</p>
+    <section>
+      <h2>Завдання 1. Форма для заповнення</h2>
+      <form id="student-form" novalidate>
+        <label>ПІБ<input name="fullname" placeholder="Мамішева Ш. А." required><small>Формат: Прізвище І. П.</small></label>
+        <label>Група<input name="group" placeholder="ІО-41" required><small>Формат: ТТ-ЧЧ</small></label>
+        <label>Факультет<input name="faculty" placeholder="ФІОТ" required><small>Формат: ТТТТ</small></label>
+        <label>Адреса<input name="address" placeholder="м. 123456" required><small>Формат: м. ЧЧЧЧЧЧ</small></label>
+        <label>Telegram<input name="telegram" placeholder="@a_bcdef" required><small>Формат: @Т_ТТТТТ</small></label>
+        <button type="submit">Підтвердити</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Завдання 2. Таблиця 6×6</h2>
+      <p>Клітинка №5: наведення — випадковий колір, клік — колір з палітри, подвійний клік — зафарбування всіх інших клітинок.</p>
+      <label for="palette">Оберіть колір:</label>
+      <input type="color" id="palette" value="#168ac4">
+      <table id="grid" aria-label="Таблиця з числами від 1 до 36"><tbody></tbody></table>
+    </section>
+  </main>
+</body>
+</html>
